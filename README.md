@@ -53,7 +53,6 @@ Sinon, vous pouvez simplement ouvrir le fichier index.html directement dans votr
 
 
 ### Structure du Projet
-<pre>
 .
 ├── backend/
 │ ├── node_modules/ (ignoré par Git)
@@ -72,7 +71,6 @@ Sinon, vous pouvez simplement ouvrir le fichier index.html directement dans votr
 ├── accueil-x.html (fil d'actualité)
 ├── profile-user-x.html (page de profil)
 └── README.md (ce fichier)
-</pre>
 
 Auteur
 Dieudonné Dipa Mulamba
