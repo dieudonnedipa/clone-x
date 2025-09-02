@@ -47,19 +47,17 @@ node server.js
 Le frontend est un simple site web statique. Vous pouvez l'ouvrir directement dans votre navigateur.
 Ouvrez un nouveau terminal (ne fermez pas celui du backend).
 Naviguez jusqu'à la racine de votre projet.
-La meilleure façon de le lancer est d'utiliser une extension comme Live Server dans VS Code. Faites un clic droit sur le fichier index.html et choisissez "Open with Live Server".
-Sinon, vous pouvez simplement ouvrir le fichier index.html directement dans votre navigateur web.
-🎉 Et voilà ! L'application devrait être fonctionnelle. Vous pouvez créer un compte ou utiliser un des comptes existants dans backend/db.json (mot de passe par défaut : password123).
+Ouvriez le fichier index.html directement dans votre navigateur web.
+🎉 Et voilà ! L'application devrait être fonctionnelle. Vous pouvez créer un compte ou utiliser un des comptes existants dans backend/db.json.
 
 
 ### Structure du Projet
-<pre>
 .
 ├── backend/
-│ ├── node_modules/ (ignoré par Git)
-│ ├── db.json (la base de données)
-│ ├── package.json (dépendances du backend)
-│ └── server.js (le serveur Express)
+│ ├── node_modules/
+│ ├── db.json
+│ ├── package.json
+│ └── server.js
 ├── css/
 │ ├── accueil.css
 │ ├── profile.css
@@ -68,11 +66,11 @@ Sinon, vous pouvez simplement ouvrir le fichier index.html directement dans votr
 │ ├── accueil.js
 │ ├── auth.js
 │ └── profile.js
-├── index.html (page de connexion/inscription)
-├── accueil-x.html (fil d'actualité)
-├── profile-user-x.html (page de profil)
-└── README.md (ce fichier)
-</pre>
+├── index.html
+├── accueil-x.html
+├── profile-user-x.html
+├── .gitignore
+└── README.md
 
 Auteur
 Dieudonné Dipa Mulamba
